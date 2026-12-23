@@ -84,6 +84,14 @@ The code comments, console messages and app interface are in Persian.
 - Some records have no identified neighborhood.
 - Hyperparameters were tuned on 80% of the data used in the out-of-fold evaluation, so those scores may be slightly optimistic.
 - Prices are asking prices from listings, not final sale prices.
+- 
+## Author
+
+**Taha Shahedi**
+
+B.Sc. final project in Computer Engineering, Damghan University
+
+Supervisor: Dr. Reza Mortazavi
 
 ## Author
 
