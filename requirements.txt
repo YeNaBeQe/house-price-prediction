@@ -1,0 +1,29 @@
+pandas
+numpy
+requests
+joblib
+matplotlib
+scikit-learn
+streamlit
+selenium
+
+# Map in the web app (app.py)
+folium
+streamlit-folium
+
+# Main models (used by train_model.py, evaluate_models.py and app.py)
+xgboost
+catboost
+
+# Bayesian hyperparameter search (optional, but used for the reported results)
+optuna
+
+# SHAP analysis (evaluate_models.py)
+shap
+
+# Correct rendering of Persian text in plots (evaluate_models.py)
+arabic-reshaper
+python-bidi
+
+# Colored console output in the scraping scripts (optional)
+colorama

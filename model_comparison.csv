@@ -1,0 +1,5 @@
+﻿مدل,MAE,Median AE,خطای نسبی,R²,CV R²,CV MAE,زمان (s),پارامترها
+Ridge Regression,1055107398,757509196,21.6,0.332,0.531,982964735,1.5,{'alpha': 0.010208423632800577}
+Random Forest,822133094,596087511,16.8,0.7,0.689,779328256,142.0,"{'n_estimators': 630, 'max_depth': 15, 'min_samples_leaf': 1, 'min_samples_split': 5, 'max_features': 0.9}"
+XGBoost,815063104,542311168,16.7,0.702,0.701,758673154,90.6,"{'n_estimators': 594, 'max_depth': 7, 'learning_rate': 0.01444265545692579, 'subsample': 0.8915022574843328, 'colsample_bytree': 0.8559590840595563, 'min_child_weight': 1}"
+CatBoost,785292983,496982749,16.1,0.696,0.684,756291832,356.3,"{'iterations': 1449, 'depth': 8, 'learning_rate': 0.07481305974635398, 'l2_leaf_reg': 1}"
